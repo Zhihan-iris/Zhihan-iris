@@ -1,13 +1,10 @@
-# 主页素材目录
+# 主页素材
 
-| 目录 | 用途 |
+| 位置 | 用途 |
 | --- | --- |
-| `banners/` | 猫咪横幅动图 |
-| `animations/` | 打字机字幕 |
-| `badges/` | 深浅主题的动态文字标签 |
-| `cards/` | 三张项目封面 |
-| `decorations/` | 草莓与星光分隔动画 |
-| `source/` | 原始静态横幅 |
-| `archive/badges/` | 已被动态标签替代的静态版本 |
+| `banners/reading-light.svg` 和 `banners/reading-dark.svg` | 透明底横幅，按 GitHub 主题切换字色。白猫插画内嵌在 SVG 中。 |
+| `animations/berry-hop.svg` | 小白猫走路、小跑和跳过草莓的循环动画。 |
+| `cards/papers.svg`、`cards/causal.svg` 和 `cards/tools.svg` | 文献、因果推断和练习入口的透明插图。 |
+| `archive/` | 旧版横幅、标签、卡片和装饰。 |
 
-主页使用的图片和动画内容保持不变，README 的相对路径已随目录调整。更新素材时按用途放进对应目录；旧版本放在 archive/。
+开启系统的“减少动态效果”后，小猫保持静止。页面文字和链接可以单独在 [README](../README.md) 里修改。

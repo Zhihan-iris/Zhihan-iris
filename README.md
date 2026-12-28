@@ -1,129 +1,60 @@
 <p align="center">
-  <img src="./assets/banners/persian-cat-banner-animated.gif" width="100%" alt="Hi, I'm Zhihan. A gently blinking fluffy white Persian cat and two tiny strawberries on a soft ivory watercolor background." />
+  <img src="./assets/banners/reading-light.svg#gh-light-mode-only" width="100%" alt="Hi, I’m Zhihan. A little curiosity, every day. 系着粉色蝴蝶结的白猫趴在书上眨眼。" />
+  <img src="./assets/banners/reading-dark.svg#gh-dark-mode-only" width="100%" alt="Hi, I’m Zhihan. A little curiosity, every day. 系着粉色蝴蝶结的白猫趴在书上眨眼。" />
 </p>
 
 <p align="center">
-  <b>在阅读里积累，在问题里生长。</b><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/reading-typewriter-dark.gif" />
-    <img src="./assets/animations/reading-typewriter-light.gif" width="380" alt="Reading thoughtfully. Learning patiently. Making little things." />
-  </picture>
+  <b>你好，我是 Zhihan。欢迎来我的小书桌。</b><br />
+  我读经济学论文，学因果推断，也用 Stata 和 Python 把书里的例子做成小实验。
 </p>
 
 <p align="center">
-  <a href="#about">关于我</a>
+  <a href="https://zhihan-iris.github.io/literature-reading/">读论文</a>
   &nbsp; · &nbsp;
-  <a href="#projects">我的作品</a>
+  <a href="https://zhihan-iris.github.io/causal-inference/">学方法</a>
   &nbsp; · &nbsp;
-  <a href="#lately">最近在做</a>
+  <a href="https://zhihan-iris.github.io/learning-websites/catalog.html">做练习</a>
   &nbsp; · &nbsp;
   <a href="./REPOSITORIES.md">仓库导航</a>
 </p>
 
-<br />
-
-<a name="about"></a>
-
-### About · 关于我
-
-你好，我是 **Zhihan**。在这里分享经济学文献阅读、因果推断笔记，以及为学习做的小工具。
-
-喜欢追问“为什么”，也喜欢把想明白的事情留下来。
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/badge-stata-dark.gif" />
-    <img src="./assets/badges/badge-stata-light.gif" height="28" alt="Stata" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/badge-python-dark.gif" />
-    <img src="./assets/badges/badge-python-light.gif" height="28" alt="Python" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/badge-econometrics-dark.gif" />
-    <img src="./assets/badges/badge-econometrics-light.gif" height="28" alt="Econometrics" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/badge-causal-inference-dark.gif" />
-    <img src="./assets/badges/badge-causal-inference-light.gif" height="28" alt="Causal inference" />
-  </picture>
+<p align="center">
+  <img src="./assets/animations/berry-hop.svg" width="100%" alt="小白猫来回小跑，轻轻跳过一颗草莓。" />
 </p>
-
-<br />
-
-<a name="projects"></a>
-
-### Projects · 我的作品
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://zhihan-iris.github.io/literature-reading/">
-        <img src="./assets/cards/card-reading.png" width="100%" alt="Reading notes — 文献阅读手记" />
-      </a>
-      <h3>文献阅读手记</h3>
-      <p>从论文中的一个问题，读到模型、证据与复现。</p>
-      <p>
-        <a href="https://zhihan-iris.github.io/literature-reading/">翻开笔记 ↗</a>
-        &nbsp; · &nbsp;
-        <a href="https://github.com/Zhihan-iris/literature-reading">查看仓库</a>
-      </p>
+    <td width="24%" align="center">
+      <a href="https://zhihan-iris.github.io/literature-reading/"><img width="150" src="./assets/cards/papers.svg" alt="翻开文献阅读手记" /></a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://zhihan-iris.github.io/causal-inference/">
-        <img src="./assets/cards/card-causal.png" width="100%" alt="Causal inference — 因果推断学习室" />
-      </a>
-      <h3>因果推断学习室</h3>
-      <p>先建立直觉，再用中文讲义与互动实验理解因果识别。</p>
-      <p>
-        <a href="https://zhihan-iris.github.io/causal-inference/">进入学习室 ↗</a>
-        &nbsp; · &nbsp;
-        <a href="https://github.com/Zhihan-iris/causal-inference">查看仓库</a>
-      </p>
+    <td width="76%">
+      <h3><a href="https://zhihan-iris.github.io/literature-reading/">文献阅读手记</a></h3>
+      <p>远程办公如何改变城市？跟着论文读模型、看证据、复现结果。</p>
+      <p><a href="https://zhihan-iris.github.io/literature-reading/#history">经济史与制度</a> · <a href="https://zhihan-iris.github.io/literature-reading/#environment">环境与能源</a> · <a href="https://zhihan-iris.github.io/literature-reading/#urban">城市与空间</a> · <a href="https://github.com/Zhihan-iris/literature-reading">仓库 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://zhihan-iris.github.io/causal-inference/"><img width="150" src="./assets/cards/causal.svg" alt="进入因果推断学习室" /></a>
+    </td>
+    <td>
+      <h3><a href="https://zhihan-iris.github.io/causal-inference/">因果推断学习室</a></h3>
+      <p>两组趋势不同，双重差分会偏多少？改改参数，看看估计值怎么变。</p>
+      <p><a href="https://zhihan-iris.github.io/causal-inference/">中文讲义与实验</a> · <a href="https://github.com/Zhihan-iris/causal-inference/tree/main/code">Stata 示例</a> · <a href="https://github.com/Zhihan-iris/causal-inference">仓库 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://zhihan-iris.github.io/learning-websites/catalog.html"><img width="150" src="./assets/cards/tools.svg" alt="打开学习小工具" /></a>
+    </td>
+    <td>
+      <h3><a href="https://zhihan-iris.github.io/learning-websites/catalog.html">学习小工具</a></h3>
+      <p>推一道计量公式，听写一段英语，或给写作素材库添一句话。</p>
+      <p><a href="https://zhihan-iris.github.io/learning-websites/econometrics/">计量经济学</a> · <a href="https://zhihan-iris.github.io/learning-websites/listening/">雅思听力</a> · <a href="https://zhihan-iris.github.io/learning-websites/writing/">雅思写作</a> · <a href="https://github.com/Zhihan-iris/learning-websites">仓库 ↗</a></p>
     </td>
   </tr>
 </table>
 
-<br />
-
-<table>
-  <tr>
-    <td width="36%" valign="middle">
-      <a href="https://zhihan-iris.github.io/learning-websites/econometrics/">
-        <img src="./assets/cards/card-tools.png" width="100%" alt="Little learning tools — 学习与小工具" />
-      </a>
-    </td>
-    <td width="64%" valign="middle">
-      <h3>学习与小工具</h3>
-      <p>把计量、听力和写作，变成每天能动手做一点的小练习。</p>
-      <p>
-        <a href="https://zhihan-iris.github.io/learning-websites/econometrics/">计量 ↗</a>
-        &nbsp; · &nbsp;
-        <a href="https://zhihan-iris.github.io/learning-websites/listening/">听力 ↗</a>
-        &nbsp; · &nbsp;
-        <a href="https://zhihan-iris.github.io/learning-websites/writing/">写作 ↗</a>
-      </p>
-      <p><a href="https://github.com/Zhihan-iris/learning-websites">查看仓库</a></p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<a name="lately"></a>
-
-### Lately · 最近在做
-
-- **读论文** — [远程办公与城市结构](https://github.com/Zhihan-iris/literature-reading/tree/main/remote-work-city-structure)、[能源监管与企业集团](https://github.com/Zhihan-iris/literature-reading/tree/main/Regulating-Conglomerates)。
-- **理方法** — 把因果推断中的假设、公式和例子串起来。
-- **做练习** — 完善计量与英语学习中的交互和反馈。
-
-<br />
-
 <p align="center">
-  <img src="./assets/decorations/strawberry-divider.gif" width="420" alt="A tiny floating strawberry with softly twinkling stars." />
-</p>
-<p align="center">
-  <i>A soft little corner for a curious mind.</i><br />
-  <sub>谢谢你来这里看看，愿你今天也有一点小小的发现。</sub>
+  <sub>书签夹在这里，下次接着读。🍓</sub>
 </p>

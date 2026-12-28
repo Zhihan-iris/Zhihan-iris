@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="152" viewBox="0 0 1200 152"><title>一只系着蝴蝶结的小白猫在草莓之间来回跑跳</title><defs>
+ <linearGradient id="berry" x2=".75" y2="1"><stop stop-color="#ffabb0"/><stop offset=".55" stop-color="#fa7883"/><stop offset="1" stop-color="#cf415a"/></linearGradient>
+ <g id="fruit" stroke-linejoin="round">
+  <path fill="url(#berry)" stroke="#d25868" stroke-width="1.2" d="M0-14C-23-22-23 1-8 16Q0 26 8 16C23 1 23-22 0-14Z"/>
+  <path fill="none" stroke="#ffefd3" stroke-width="2.3" stroke-linecap="round" d="M-11-5v1M-4-3v2M5-5v2M12-6v1M-8 4v1M0 5v2M8 3v1M0 13v1"/>
+  <path fill="#88a173" stroke="#778f62" d="M0-13Q-10-23-17-16L-7-12Q-13-10-13-6L-3-10L1-5L3-12L14-9L9-14L15-18Q8-20 1-16L-1-23L-4-22Z"/>
+ </g>
+ <path id="star" d="M0-17Q1-1 12 0Q1 1 0 17Q-1 1-12 0Q-1-1 0-17Z" fill="#efbc77"/>
+ <g id="flower" fill="#fff8ed" stroke="#eac6a6" stroke-width="1.1">
+ <ellipse rx="5" ry="7" cy="-6" transform="rotate(0)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(72)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(144)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(216)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(288)"/><circle r="4" fill="#ffbf53"/></g>
+</defs>
+<style>
+.travel{transform:translateX(126px)}
+@media (prefers-reduced-motion:no-preference) {
+.travel{animation:travel 12s linear infinite}
+.turn{animation:turn 12s steps(1,end) infinite}
+.jump{animation:leap 6s linear infinite}
+.step{animation:stride .36s linear infinite}
+.tail{animation:wave .72s ease-in-out infinite alternate}
+.face{animation:nod .36s ease-in-out infinite}
+.spark{animation:light 6s ease-in-out infinite}
+@keyframes travel{
+0%{transform:translateX(126px)}13%{transform:translateX(293px)}21%{transform:translateX(483px)}29%{transform:translateX(717px)}37%{transform:translateX(907px)}50%{transform:translateX(1074px)}
+63%{transform:translateX(907px)}71%{transform:translateX(717px)}79%{transform:translateX(483px)}87%{transform:translateX(293px)}100%{transform:translateX(126px)}}
+@keyframes turn{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes leap{
+0%,38%,62%,100%{transform:translateY(0)}
+40%{transform:scaleY(.87)}
+42%{transform:translateY(-2px) rotate(-14deg)}
+44%{transform:translateY(-25px) rotate(-11deg)}
+46%{transform:translateY(-42px) rotate(-8deg)}
+48%{transform:translateY(-52px) rotate(-4deg)}
+50%{transform:translateY(-55px)}
+52%{transform:translateY(-52px) rotate(4deg)}
+54%{transform:translateY(-42px) rotate(8deg)}
+56%{transform:translateY(-25px) rotate(11deg)}
+58%{transform:translateY(-2px) rotate(12deg)}
+60%{transform:scaleY(.86)}}
+@keyframes stride{0%,100%{transform:rotate(-35deg)}25%{transform:rotate(0deg)}50%{transform:rotate(35deg)}75%{transform:translateY(-8px) rotate(0deg)}}
+@keyframes wave{from{transform:rotate(-12deg)}to{transform:rotate(15deg)}}
+@keyframes nod{50%{transform:translateY(-2.3px) rotate(-3deg)}}
+@keyframes light{0%,41%,61%,100%{opacity:.2}50%{opacity:1}}
+}
+</style>
+<path d="M50 138H1150" stroke="#de8c98" stroke-width="1.8" stroke-dasharray="3 10" stroke-linecap="round" opacity=".65"/>
+<use xlink:href="#flower" transform="translate(55 131) rotate(-25) scale(0.95)"/><use xlink:href="#flower" transform="translate(1145 131) rotate(21) scale(0.95)"/>
+<use xlink:href="#fruit" transform="translate(601 117) rotate(14) scale(1)"/><use xlink:href="#flower" transform="translate(580 129) rotate(-12) scale(0.63)"/>
+<g class="spark"><use xlink:href="#star" transform="translate(636 112) rotate(0) scale(0.54)"/><use xlink:href="#star" transform="translate(562 105) rotate(0) scale(0.48)"/></g>
+<g transform="translate(0 137)" stroke="#b17a73" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<g class="travel"><g class="turn"><g class="jump">
+<g transform="translate(-26 -32)"><g class="tail"><path d="M1 10C-37 10-49-28-33-33S-27-11 5-8" fill="#fff9f5"/></g></g>
+<g transform="translate(-19 -23)"><g class="step" style="animation-delay:-0.18s"><path d="M-8-2Q-13 6-8 18Q-9 24 2 23Q13 23 10 18Q9 15 5 15L8-2" fill="#f3dcd5"/></g></g><g transform="translate(17 -23)"><g class="step" style="animation-delay:-0.09s"><path d="M-8-2Q-13 6-8 18Q-9 24 2 23Q13 23 10 18Q9 15 5 15L8-2" fill="#f3dcd5"/></g></g>
+<path d="M-32-17Q-43-23-34-39Q-26-56 11-50L32-40Q40-20 16-12Q-10-5-32-17Z" fill="#fffaf5"/>
+<g transform="translate(-22 -23)"><g class="step" style="animation-delay:-0s"><path d="M-8-2Q-13 6-8 18Q-9 24 2 23Q13 23 10 18Q9 15 5 15L8-2" fill="#fffaf5"/></g></g><g transform="translate(18 -23)"><g class="step" style="animation-delay:-0.27s"><path d="M-8-2Q-13 6-8 18Q-9 24 2 23Q13 23 10 18Q9 15 5 15L8-2" fill="#fffaf5"/></g></g>
+<g transform="translate(25 -47)"><g class="face">
+<path fill="#fffaf5" d="M-24-7L-25-27Q-25-32-21-29L-6-21Q2-23 12-19L24-26Q27-28 26-22L25-6Q36 13 11 18Q-9 25-25 12L-30 6L-26 5Q-31 0-24-7Z"/>
+<path fill="#f7b5b7" stroke="none" d="M-21-13L-22-24L-11-18ZM16-16L23-22L22-11Z"/>
+<g fill="#503b47" stroke="none"><ellipse cx="-4" cy="-2" rx="3.6" ry="4.8"/><ellipse cx="18" cy="-3" rx="3.3" ry="4.5"/></g>
+<path d="M-5-4h.3M17-5h.3" stroke="#fff"/>
+<path d="M6 3q2 5 5 0Z" fill="#e9858a" stroke="#dc8486"/>
+<path d="M-13 5h5M21 4h4" stroke="#fbb5b6" stroke-width="4"/>
+<path fill="#fb8999" stroke="#c15870" d="M-11 18Q-28 4-24 25Q-22 28-12 22Q2 32 0 21Q2 11-11 18Z"/>
+<circle cx="-12" cy="20" r="3.7" fill="#ffd5d8" stroke="#c15870"/>
+</g></g></g></g></g></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="164" viewBox="0 0 220 164"><title>Causal inference</title><defs>
+ <linearGradient id="berry" x2=".75" y2="1"><stop stop-color="#ffabb0"/><stop offset=".55" stop-color="#fa7883"/><stop offset="1" stop-color="#cf415a"/></linearGradient>
+ <g id="fruit" stroke-linejoin="round">
+  <path fill="url(#berry)" stroke="#d25868" stroke-width="1.2" d="M0-14C-23-22-23 1-8 16Q0 26 8 16C23 1 23-22 0-14Z"/>
+  <path fill="none" stroke="#ffefd3" stroke-width="2.3" stroke-linecap="round" d="M-11-5v1M-4-3v2M5-5v2M12-6v1M-8 4v1M0 5v2M8 3v1M0 13v1"/>
+  <path fill="#88a173" stroke="#778f62" d="M0-13Q-10-23-17-16L-7-12Q-13-10-13-6L-3-10L1-5L3-12L14-9L9-14L15-18Q8-20 1-16L-1-23L-4-22Z"/>
+ </g>
+ <path id="star" d="M0-17Q1-1 12 0Q1 1 0 17Q-1 1-12 0Q-1-1 0-17Z" fill="#efbc77"/>
+ <g id="flower" fill="#fff8ed" stroke="#eac6a6" stroke-width="1.1">
+ <ellipse rx="5" ry="7" cy="-6" transform="rotate(0)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(72)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(144)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(216)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(288)"/><circle r="4" fill="#ffbf53"/></g>
+</defs><g stroke="#a76569" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"><path fill="#fff9ef" d="M33 41H187V133H33Z"/><path d="M26 39Q26 33 32 33H188Q194 33 194 39V45H26Z" fill="#f3a1ae"/>
+<path fill="none" d="M106 69L71 98M79 97L71 98L73 90M120 69L149 98M148 90L149 98L141 96M84 111H137L131 105M137 111L131 117"/>
+<circle cx="63" cy="111" r="12" fill="#adc3a1"/><circle cx="157" cy="111" r="12" fill="#f5a4ac"/><use xlink:href="#fruit" transform="translate(111 65) rotate(10) scale(0.76)"/><use xlink:href="#flower" transform="translate(179 127) rotate(0) scale(1.12)"/></g><use xlink:href="#star" transform="translate(21 61) rotate(0) scale(0.7)"/><use xlink:href="#star" transform="translate(193 92) rotate(0) scale(0.55)"/><use xlink:href="#star" transform="translate(165 20) rotate(0) scale(0.52)"/></svg>

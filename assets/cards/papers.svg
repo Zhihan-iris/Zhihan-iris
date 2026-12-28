@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="164" viewBox="0 0 220 164"><title>Reading notes</title><defs>
+ <linearGradient id="berry" x2=".75" y2="1"><stop stop-color="#ffabb0"/><stop offset=".55" stop-color="#fa7883"/><stop offset="1" stop-color="#cf415a"/></linearGradient>
+ <g id="fruit" stroke-linejoin="round">
+  <path fill="url(#berry)" stroke="#d25868" stroke-width="1.2" d="M0-14C-23-22-23 1-8 16Q0 26 8 16C23 1 23-22 0-14Z"/>
+  <path fill="none" stroke="#ffefd3" stroke-width="2.3" stroke-linecap="round" d="M-11-5v1M-4-3v2M5-5v2M12-6v1M-8 4v1M0 5v2M8 3v1M0 13v1"/>
+  <path fill="#88a173" stroke="#778f62" d="M0-13Q-10-23-17-16L-7-12Q-13-10-13-6L-3-10L1-5L3-12L14-9L9-14L15-18Q8-20 1-16L-1-23L-4-22Z"/>
+ </g>
+ <path id="star" d="M0-17Q1-1 12 0Q1 1 0 17Q-1 1-12 0Q-1-1 0-17Z" fill="#efbc77"/>
+ <g id="flower" fill="#fff8ed" stroke="#eac6a6" stroke-width="1.1">
+ <ellipse rx="5" ry="7" cy="-6" transform="rotate(0)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(72)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(144)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(216)"/><ellipse rx="5" ry="7" cy="-6" transform="rotate(288)"/><circle r="4" fill="#ffbf53"/></g>
+</defs><g stroke="#a76569" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"><path d="M36 51Q70 39 110 60Q149 40 184 51V136Q150 124 110 145Q70 124 36 136Z" fill="#f8a5ad"/>
+<path d="M41 45Q74 37 110 55Q146 37 179 45V129Q147 120 110 139Q73 120 41 129Z" fill="#fff9ef"/>
+<path d="M110 55V139M55 69Q76 64 96 75M55 84Q76 79 96 90M55 99Q76 94 88 101M125 75Q146 64 165 69M125 90Q146 79 165 84M125 105Q146 94 157 98" fill="none" stroke="#c49781"/>
+<path fill="#fa8894" d="M139 45L139 84L147 76L155 81V42Z"/><use xlink:href="#fruit" transform="translate(57 124) rotate(-22) scale(0.95)"/></g><use xlink:href="#star" transform="translate(21 61) rotate(0) scale(0.7)"/><use xlink:href="#star" transform="translate(193 92) rotate(0) scale(0.55)"/><use xlink:href="#star" transform="translate(165 20) rotate(0) scale(0.52)"/></svg>
